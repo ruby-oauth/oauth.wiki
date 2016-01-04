@@ -4,6 +4,7 @@ To accomplish this, you have to recreate the request token. Therefore in the fir
 ```
 request_token = oauth_client.get_request_token oauth_callback: @callback_url
 store_in_db(db_model.req_token(request_token.to_yaml))
+redirect_to request_token.authorize_url
 ```
 
 Now, use this request token, and add the `oauth_verifier` option to the `get_access_token` method call available on the Oauth Consumer:
