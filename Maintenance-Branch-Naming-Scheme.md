@@ -7,7 +7,9 @@ v0.5-maintenance
 v0.6-maintenance
 ```
 
-# Major Release post 1.0 relase, using 1.x.y, and 2.x.y as examples:
+# Major Release post 1.0 relase
+
+For each major release in the X.anything using 1.y.z, and 2.y.z as examples:
 
 ```
 v1-maintenance
